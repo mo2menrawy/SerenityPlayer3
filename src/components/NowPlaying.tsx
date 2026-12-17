@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Track, Bookmark } from '../types';
-import { Play, Pause, SkipForward, SkipPrevious, Shuffle, Repeat, Bookmark as BookmarkIcon, ListMusic, Volume2, Sparkles, Disc, ChevronDown, Clock, FileText } from 'lucide-react';
+import { Play, Pause, SkipForward, RotateCcw, Shuffle, Repeat, Bookmark as BookmarkIcon, ListMusic, Volume2, Sparkles, Disc, ChevronDown, Clock, FileText } from 'lucide-react';
 
 interface NowPlayingProps {
   track: Track | null;
@@ -190,7 +190,7 @@ export const NowPlaying: React.FC<NowPlayingProps> = ({
           className="w-12 h-12 rounded-full bg-secondary text-secondary-foreground flex items-center justify-center shadow hover:opacity-90 transition-opacity"
           title="السابق"
         >
-          <SkipBack className="w-6 h-6" />
+          <RotateCcw className="w-6 h-6" />
         </button>
 
         <button

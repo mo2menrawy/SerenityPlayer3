@@ -14,7 +14,7 @@ import { NowPlaying } from './components/NowPlaying';
 import { MiniPlayer } from './components/MiniPlayer';
 import { QueueModal } from './components/QueueModal';
 import { BookmarksModal } from './components/BookmarksModal';
-import { Home, Library, Podcasts, Sparkles, Settings as SettingsIcon, Disc } from 'lucide-react';
+import { Home, Library, Headphones, Sparkles, Settings as SettingsIcon, Disc } from 'lucide-react';
 
 export default function App() {
   // Persistence state
@@ -283,7 +283,7 @@ export default function App() {
           {[
             { id: 'HOME', label: 'الرئيسية', icon: Home },
             { id: 'LIBRARY', label: 'المكتبة', icon: Library },
-            { id: 'PODCASTS', label: 'البودكاست', icon: Podcasts },
+            { id: 'PODCASTS', label: 'البودكاست', icon: Headphones },
             { id: 'AMBIENT', label: 'أصوات الطبيعة', icon: Sparkles },
             { id: 'SETTINGS', label: 'الإعدادات', icon: SettingsIcon },
           ].map(tab => {
@@ -424,7 +424,7 @@ export default function App() {
         {[
           { id: 'HOME', label: 'الرئيسية', icon: Home },
           { id: 'LIBRARY', label: 'المكتبة', icon: Library },
-          { id: 'PODCASTS', label: 'البودكاست', icon: Mic },
+          { id: 'PODCASTS', label: 'البودكاست', icon: Headphones },
           { id: 'AMBIENT', label: 'الطبيعة', icon: Sparkles },
           { id: 'SETTINGS', label: 'الإعدادات', icon: SettingsIcon },
         ].map(tab => {
