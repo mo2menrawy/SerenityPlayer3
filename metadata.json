@@ -1,0 +1,6 @@
+{
+  "name": "تطوير مشروعات جيت هاب",
+  "description": "تطبيق لمساعدة المستخدمين في تعديل وتطوير تطبيقاتهم الموجودة على مستودعات جيت هاب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
